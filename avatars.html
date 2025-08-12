@@ -1,0 +1,190 @@
+<html>
+    <head>
+        <title>Avatars</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.7/dist/umd/popper.min.js" integrity="sha384-zYPOMqeu1DAVkHiLqWBUTcbYfZ8osu1Nd6Z89ify25QV9guujx43ITvfi12/QExE" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.min.js" integrity="sha384-Y4oOpwW3duJdCWv5ly8SCFYWqFDsfob/3GkgExXKV4idmbt98QcxXYs9UoXAB7BZ" crossorigin="anonymous"></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+
+    <style>
+        .top{
+            position: relative;
+        }
+
+        .nextButtton{
+            position: absolute;
+            top: 50%;
+            right: 0;
+            width: 70px;
+            height: 30px;
+            border: 5px solid #8caf46;
+            line-height: 20px;
+            text-align: center;
+            vertical-align: middle;
+            background-color: #a0c950;
+            color: cornsilk
+        }
+
+        .nextButtton a{display: block;}
+
+        #two{
+            display: none;
+        }
+
+        #one{
+            display: block;
+        }
+    </style>
+
+
+    <script>
+        var count = 1;
+        var num = (count%2);
+        function next(){
+            if (num == 1){
+                document.getElementById('one').style.display = 'block';
+                document.getElementById('two').style.display = 'none';
+            } else {
+                document.getElementById('one').style.display = 'none';
+                document.getElementById('two').style.display = 'block';
+            }
+            count = count+ 1;
+            num = (count%2);
+        }
+    </script>
+
+<body>
+    <embed type="text/html" src="nav.html" height="500px" style="display:inline; position:absolute; left: 0;">
+
+    <div class="card mx-auto d-block" style="width: 35rem; margin-top: 20px; margin-bottom: 20px;">
+        <div class="top"><small>Avatars of Fears</small><small><span class="hp">Hp ???</span></small></div>
+
+        <div class="nextButtton" onclick="next()"><a>Button</a></div>
+
+        <section id="one">
+
+            <div><img src="img/eye3.png" class="eye" style="margin-left: 10px;"> <strong>Hezekiah Wakely</strong></div>
+
+            <img src="img/heze.jpg" class="card-img-top" alt="Hezekiah Wakely">
+            <div class="card-body">
+
+            <p class="card-title lead">Hezekiah Wakely's statement regarding his career as a gravedigger, compiled from a series of letters to Nathaniel Beale between 1837 and 1839.</p>
+            
+            </div>
+
+            <ul class="list-group list-group-flush">
+
+            <li class="list-group-item">
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">August 1837
+                    <p class="notify">
+                        Hezekiah expressed his gratitude to Nathaniel for installing him as a sexton at a churchyard. He stated that the Reverend's sermons are good if not sleep-inducing, and he has felt welcome and happy at the church. However, his sleep problems have not ceased despite working himself to exhaustion. He assured Nathaniel that he would not go back to alcoholism to remedy this, and that despite the morbidity of it, he only seemed to get a good night's sleep on nights where he digs graves. He almost expressed a desire to dig more graves, but retracted it as it would mean there would need to be more deaths requiring them.
+                    </p>
+                </div>
+            </li>
+
+            <li class="list-group-item">         
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">February 1838
+                    <p class="notify">
+                        Hezekiah, who was bedridden with a fever, expresses further his love for the churchyard due to its peaceful quiet and the knowledge of the souls contentedly buried underneath. When he could, he sleeps in the graveyard, though he assures Nathaniel that it is not out of a desire for death but the serenity of the dead. However, he recalled that his graves had been growing deeper to the point where his ladder could not reach the top, and that at one point, he lay down in one and slept in it. He described a dream in which the grave filled with rainwater and collapsed in on itself, completely burying him in soil, filling his lungs. Despite describing his terror, Hezekiah stated that the feeling was wonderful, and expressed envy at the corpses who knew the safety of being buried.
+                    </p>
+                </div>
+            </li>
+
+            <li class="list-group-item">
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">June 1838
+                <p class="notify">
+                    Hezekiah described an incident with young Nellie Cooper, who was presumed dead by drowning and about to be buried in a grave he had dug earlier. She woke up inside her coffin mere minutes before she was to be buried. Her struggle caused the pallbearers to drop the coffin and it shattered on the ground. He expressed that if he were in Nellie's situation, he would be upset that he did not get buried alive. Though she was physically unharmed, the Reverend was shaken by this and ordered the graves be fit with safety bells, to Hezekiah's dismay.
+                </p>
+                </div>
+            </li>
+
+            <li class="list-group-item">
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">December 1838
+                <p class="notify">
+                    Hezekiah, clearly becoming more unhinged, complained about the ringing of the bells disturbing his sleep. He mentioned that the bell over Jacob the baker's grave kept ringing, but he cut the cord as he believed Jacob deserved the rest after a life of hard work. He ends the letter by saying he can no longer get his clothes clean.
+                </p>
+                </div>
+            </li>
+
+            <li class="list-group-item">
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">January 1839
+                <p class="notify">
+                    Hezekiah expressed disappointment that after the last letter, Nathaniel reported him to the church, and he was let go even though they could not find substantial evidence that he had cut the cord. He can no longer sleep outside of the graveyard, and say he should have known Nathaniel would not understand him. He states "As I did with the Reverend, I will come and I will show you once and forever the true and glorious peace of The Buried."
+                </p>
+                </div>
+            </li>
+
+            </ul>
+
+        </section>
+
+
+        <section id="two">
+
+            <div><img src="img/eye3.png" class="eye" style="margin-left: 10px;"> <strong>AHHHHH</strong></div>
+
+            <img src="img/heze.jpg" class="card-img-top" alt="Hezekiah Wakely">
+            <div class="card-body">
+
+            <p class="card-title lead">Hezekiah Wakely's statement regarding his career as a gravedigger, compiled from a series of letters to Nathaniel Beale between 1837 and 1839.</p>
+            
+            </div>
+
+            <ul class="list-group list-group-flush">
+
+            <li class="list-group-item">
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">August 1837
+                    <p class="notify">
+                        Hezekiah expressed his gratitude to Nathaniel for installing him as a sexton at a churchyard. He stated that the Reverend's sermons are good if not sleep-inducing, and he has felt welcome and happy at the church. However, his sleep problems have not ceased despite working himself to exhaustion. He assured Nathaniel that he would not go back to alcoholism to remedy this, and that despite the morbidity of it, he only seemed to get a good night's sleep on nights where he digs graves. He almost expressed a desire to dig more graves, but retracted it as it would mean there would need to be more deaths requiring them.
+                    </p>
+                </div>
+            </li>
+
+            <li class="list-group-item">         
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">February 1838
+                    <p class="notify">
+                        Hezekiah, who was bedridden with a fever, expresses further his love for the churchyard due to its peaceful quiet and the knowledge of the souls contentedly buried underneath. When he could, he sleeps in the graveyard, though he assures Nathaniel that it is not out of a desire for death but the serenity of the dead. However, he recalled that his graves had been growing deeper to the point where his ladder could not reach the top, and that at one point, he lay down in one and slept in it. He described a dream in which the grave filled with rainwater and collapsed in on itself, completely burying him in soil, filling his lungs. Despite describing his terror, Hezekiah stated that the feeling was wonderful, and expressed envy at the corpses who knew the safety of being buried.
+                    </p>
+                </div>
+            </li>
+
+            <li class="list-group-item">
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">June 1838
+                <p class="notify">
+                    Hezekiah described an incident with young Nellie Cooper, who was presumed dead by drowning and about to be buried in a grave he had dug earlier. She woke up inside her coffin mere minutes before she was to be buried. Her struggle caused the pallbearers to drop the coffin and it shattered on the ground. He expressed that if he were in Nellie's situation, he would be upset that he did not get buried alive. Though she was physically unharmed, the Reverend was shaken by this and ordered the graves be fit with safety bells, to Hezekiah's dismay.
+                </p>
+                </div>
+            </li>
+
+            <li class="list-group-item">
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">December 1838
+                <p class="notify">
+                    Hezekiah, clearly becoming more unhinged, complained about the ringing of the bells disturbing his sleep. He mentioned that the bell over Jacob the baker's grave kept ringing, but he cut the cord as he believed Jacob deserved the rest after a life of hard work. He ends the letter by saying he can no longer get his clothes clean.
+                </p>
+                </div>
+            </li>
+
+            <li class="list-group-item">
+                <div class="text"><img src="img/eye3.png" class="eye" style="margin-right: 10px;">January 1839
+                <p class="notify">
+                    Hezekiah expressed disappointment that after the last letter, Nathaniel reported him to the church, and he was let go even though they could not find substantial evidence that he had cut the cord. He can no longer sleep outside of the graveyard, and say he should have known Nathaniel would not understand him. He states "As I did with the Reverend, I will come and I will show you once and forever the true and glorious peace of The Buried."
+                </p>
+                </div>
+            </li>
+
+            </ul>
+
+        </section>
+
+
+    </div>
+
+</body>
+
+
+
+</html>

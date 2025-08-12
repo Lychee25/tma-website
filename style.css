@@ -1,0 +1,120 @@
+body {
+  background-color: rgb(96, 2, 96);
+}
+
+.hp {
+  float: right;
+}
+
+#tooltip, .text {
+  border-bottom: 1px dotted #b682ac;
+  margin-right: 5px;
+}
+
+#tooltip .tooltiptext {
+  visibility: hidden;
+  width: 350px;
+  background-color: rgb(137, 5, 142);
+  color: azure;
+  text-align: center;
+  padding: 5px 5px;
+  top: -5px;
+  left: 110%;
+  border-radius: 6px;
+  position: absolute;
+}
+
+#tooltip:hover .tooltiptext {
+  visibility: visible;
+}
+
+#tooltip .tooltiptext::after {
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  margin-top: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: transparent black transparent transparent;
+}
+
+#blind, .text {
+  color: black;
+  height: 30px
+}
+
+#blind .notify, .text .notify {
+  visibility: hidden;
+}
+
+#blind:hover, .text:hover{
+  height: auto;
+}
+
+#blind:hover .notify, .text:hover .notify {
+  visibility: visible;
+}
+
+.top {
+  border-bottom: 2px solid rgb(96, 2, 96);
+}
+.eye{
+  width: 20px;
+  height: 30px;
+}
+
+select{
+  border: none;
+}
+
+nav{
+  position: fixed;
+  top: 0px;
+  left: 0px;
+}
+
+nav ul{
+  list-style-type: none;
+}
+
+nav ul li{
+  float: left;
+  background-color: #b682ac;
+  padding: 3px 5px;
+  margin: 3px 0px;
+  color: cornsilk;
+  width: 120px;
+  height: 30px;
+  border-right: 2px solid rgb(96, 2, 96);
+}
+
+.list{
+  display: none;
+  position: absolute;
+  min-width: 130px;
+}
+
+.list a{
+  color:cornsilk;
+  padding: 7px 16px;
+  text-decoration: none;
+  display: block;
+  background-color: #a0c950;
+  font-size: 12px;
+  border-bottom: 2px solid #8caf46;
+}
+
+.list a:hover{
+  background-color: #8caf46;
+}
+
+#entity:hover .list{
+  display: block;
+}
+
+embed{
+  display:inline; 
+  position:absolute; 
+  top: 0px;
+  left: 0px;
+}
